@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body, #root { min-height: 100%; }
+body { margin: 0; color: #fff; font-family: ui-rounded, system-ui, -apple-system, sans-serif; -webkit-tap-highlight-color: transparent;
+  background: radial-gradient(circle at 20% 0%, #5b21b6 0%, transparent 50%), radial-gradient(circle at 90% 100%, #be185d 0%, transparent 45%), #12062b; background-attachment: fixed; }
+.btn { @apply rounded-2xl px-5 py-4 text-lg font-extrabold transition active:scale-95 disabled:opacity-40; }
+.neon { text-shadow: 0 0 12px #e879f9, 0 0 30px #a855f7; }
+.card { @apply rounded-3xl border border-white/15 bg-white/10 p-4 backdrop-blur; }
